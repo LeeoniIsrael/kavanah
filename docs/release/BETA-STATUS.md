@@ -4,14 +4,15 @@
 
 ## Source and evidence
 
-- Isolated release branch `codex/kavanah-beta-1.0-20261229`, source `f400909254f9db679614e90057d0a4d7ca025c34`. This status also accompanies the separate September Documents branch.
+- Isolated release branch `codex/kavanah-beta-1.0-20261229`, source `1580350f5987a6823182388773af21318f837177`. This status also accompanies the separate September Documents branch.
 - Reviewed patch `f01c12c911787147d0094a296321c9dae3c4ba574964397b37cf6f3ef14cd8a2` applied once at `9380e59` after checking all 15 preimages. All postimages and app/src matched. Lock SHA-256 `ca2404357b7497ac731ed148f13c6e0b3a90a46f7cd90869a4021cbed4c2d459`.
-- Clean macOS install matched 1,433 packages, with 102 optional entries absent. The original candidate passed 425 unit and 127 mocked UI tests. Follow-up client passed typecheck, 445 unit, 129 mocked UI, 29 Node checks including the 10 regressions and a separate catalog check. The two Apple backend suites passed 46 and 19 synthetic checks. None establishes real provider revocation.
+- Clean macOS install matched 1,433 packages, with 102 optional entries absent. The original candidate passed 425 unit and 127 mocked UI tests. Follow-up client passed typecheck, 446 unit, 129 mocked UI, 29 Node checks including the 10 regressions and a separate catalog check. The two Apple backend suites passed 46 and 19 synthetic checks. None establishes real provider revocation.
 - Xcode 27.3 clean arm64 Release simulator build opened the sign-in screen. Pod versions matched Build 35. Only two path-derived checksums differed. No Metro server or port. iPhone and iPad support retained.
 - Target today is Kavanah Staging, QA only, us-east-2. Read-only verification found nine migrations, RLS on three public tables and no storage buckets. No Development fallback. The owner selected a conversion plan only. A separate approval is needed for any live conversion after QA, encrypted backup, restore and isolation checks.
+- Staging accepted Apple sign-in, followed by immediate logout. The new simulator build skips an unsupported credential-state query on simulators only. Hardware checks remain enabled. Verified the new build opens with the matching installed bundle. A persistent session remains unproven.
 
 ## Next action
 
-On the Kavanah Build35 Review Disposable simulator only, sign in using a separate consenting disposable Apple Account. Stop if a personal account appears. No passwords, codes or screenshots in chat. Verify fresh Apple and staging session evidence before any lifecycle activation. Keep the real phone untouched.
+Confirm the account is disposable before retrying on Kavanah Build35 Review Disposable. Stop on any uncertainty. No passwords, codes or screenshots in chat. Verify fresh Apple and staging session evidence before any lifecycle activation. Keep the real phone untouched.
 
 Remaining gates include live Apple exchange, revocation, deletion, renewed consent and two-account Friends, approved backend and policies, content rights, moderation, authenticated App Store Connect team and build checks, distribution signing, physical-device and iPad acceptance, five independent walks, reviewer access, final screenshots and owner authorization. External Beta App Review and link verification must precede sharing. Start with five known adults, cap 25. A public link can be forwarded. No public App Store submission.
