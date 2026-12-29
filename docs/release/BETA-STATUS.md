@@ -4,12 +4,14 @@
 
 ## Source and evidence
 
-- Isolated release branch `codex/kavanah-beta-1.0-20261229`, source `1580350f5987a6823182388773af21318f837177`. This status also accompanies the separate September Documents branch.
+- Isolated release branch `codex/kavanah-beta-1.0-20261229`, source `d78044060761fd89ac299a2a2f8e4848fd4d8e67`. This status also accompanies the separate September Documents branch.
 - Reviewed patch `f01c12c911787147d0094a296321c9dae3c4ba574964397b37cf6f3ef14cd8a2` applied once at `9380e59` after checking all 15 preimages. All postimages and app/src matched. Lock SHA-256 `ca2404357b7497ac731ed148f13c6e0b3a90a46f7cd90869a4021cbed4c2d459`.
 - Clean macOS install matched 1,433 packages, with 102 optional entries absent. The original candidate passed 425 unit and 127 mocked UI tests. Follow-up client passed typecheck, 446 unit, 129 mocked UI, 29 Node checks including the 10 regressions and a separate catalog check. The two Apple backend suites passed 46 and 19 synthetic checks. None establishes real provider revocation.
 - Xcode 27.3 clean arm64 Release simulator build opened the sign-in screen. Pod versions matched Build 35. Only two path-derived checksums differed. No Metro server or port. iPhone and iPad support retained.
 - Target today is Kavanah Staging, QA only, us-east-2. Read-only verification found nine migrations, RLS on three public tables and no storage buckets. No Development fallback. The owner selected a conversion plan only. A separate approval is needed for any live conversion after QA, encrypted backup, restore and isolation checks.
-- Staging accepted Apple sign-in, followed by immediate logout. The new simulator build skips an unsupported credential-state query on simulators only. Hardware checks remain enabled. Verified the new build opens with the matching installed bundle. A persistent session remains unproven.
+- Staging accepted Apple sign-in, followed by immediate logout. The new simulator build skips an unsupported credential-state query on simulators only. Hardware checks remain enabled. Verified the new build opens with the matching installed bundle. After a device reboot one restore timed out. Retry reached sign-in. A persistent session remains unproven.
+
+The installed app omits 18 unused icon fonts and includes updated offline notices. All 2,541 spoken rows have three text formats. Shema matches across both readers. These checks cover presence and consistency only.
 
 ## Next action
 
