@@ -1,6 +1,6 @@
-# Kavanah 1.0 · external beta · 29 December 2026
+# Kavanah 1.0 · external beta · 30 December 2026
 
-**Held before external distribution.** No upload, submission, invitation or production change. The approved private iPhone 1.0 (35) is unchanged. The simulator uses the same version number for QA. No distribution number has been assigned.
+**Held before external distribution.** No upload, submission, invitation or production change. The approved private iPhone 1.0 (35) is unchanged. Private QA builds reuse 1.0 (35). No distribution number has been assigned.
 
 ## Source and evidence
 
@@ -17,9 +17,17 @@
 
 The installed app omits 18 unused icon fonts and includes updated offline notices. All 2,541 spoken rows have three text formats. Shema matches across both readers. These checks cover presence and consistency only.
 
+## December 30 checks
+
+- Private proposal and tests through `cab7afffaee98c97a633c6179db1d0a4e0337c08`. The application code is unchanged. A regression reproduced a missing account suspension check. The offline proposal now rejects suspended users and expired sessions before Apple revocation and again at deletion. All 30 Node checks passed, including synthetic deletion and replay, removal of the target profile, session and dummy credential, and preservation of the other profile and credential. No hosted changes.
+- Reran 55 account tests and 19 mocked UI checks, all passed. Support, privacy and terms returned HTTPS 200 and linked to the feedback address. Delivery is unverified. The private review worksheet contains proposed corrections for synchronized preferences and private completion records.
+- Started an isolated arm64 iPhoneOS Release build of the same QA source with existing development signing profiles. The profiles match the approved app team. Build result and signatures still need confirmation. No install or upload. A local development identity is available. Distribution signing remains unverified.
+
 ## Next action
 
-Use a separate consenting Apple Account for the deletion test. Its email must be different from the Google test login and existing Kavanah accounts. Do not sign out of any personal Apple device, delete the Google account or revoke a personal Apple authorization. Verify the new Apple identity and isolated session before enabling any lifecycle work.
+Open Kavanah in App Store Connect with the existing developer account. The TestFlight page redirected to sign-in. Verify the team, bundle, agreements, uploaded builds and external eligibility before choosing a distribution number. No new account is needed for this step.
+
+The owner paused the simulator sign-in attempt. The separate simulator is shut down with data preserved. Resume the live deletion test only with a consenting, isolated test identity on a suitable test device. Never use personal or Google sessions for destructive checks.
 
 Keep Google out of distribution pending cancellation, sign-out, linked-account isolation, deletion and privacy checks. The public policy still describes Apple-only sign-in and Development. The updated drafts remain private.
 
